@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+        <nav>
+            <a href="/" class="button">Inicio</a>
+            <a href="/contact" class="button">Contacto</a>
+        </nav>
+    </div>
+
+    <div class="content">
+        <h2>Nuestros Productos</h2>
+
+        <div id="product-list">
+            {{foreach:products}}
+            <div class="product-card">
+                <h3>{{item.name}}</h3>
+                <p>{{item.description}}</p>
+                <p><strong>Precio:</strong> ${{item.price}}</p>
+                <p><strong>Categoría:</strong> {{item.category}}</p>
+            </div>
+            {{endforeach}}
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 Tienda JERK Framework. Todos los derechos reservados.</p>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

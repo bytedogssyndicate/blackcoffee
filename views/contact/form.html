@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+        <nav>
+            <a href="/" class="button">Inicio</a>
+            <a href="/contact" class="button">Contacto</a>
+        </nav>
+    </div>
+    
+    <div class="content">
+        <h2>Contáctanos</h2>
+        
+        <form id="contact-form">
+            <div style="margin-bottom: 15px;">
+                <label for="name" style="display: block; margin-bottom: 5px;">Nombre:</label>
+                <input type="text" id="name" name="name" required style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+            </div>
+            
+            <div style="margin-bottom: 15px;">
+                <label for="email" style="display: block; margin-bottom: 5px;">Email:</label>
+                <input type="email" id="email" name="email" required style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+            </div>
+            
+            <div style="margin-bottom: 15px;">
+                <label for="message" style="display: block; margin-bottom: 5px;">Mensaje:</label>
+                <textarea id="message" name="message" required rows="5" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;"></textarea>
+            </div>
+            
+            <button type="submit" class="button">Enviar Mensaje</button>
+        </form>
+    </div>
+    
+    <div class="footer">
+        <p>&copy; 2026 Tienda JERK Framework. Todos los derechos reservados.</p>
+    </div>
+    
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

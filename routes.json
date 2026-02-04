@@ -1,0 +1,17 @@
+[
+  {
+    "path": "/static",
+    "method": "GET",
+    "static": {
+      "dir": "./public",
+      "index": [],
+      "cacheControl": "public, max-age=3600"
+    }
+  },
+  {
+    "path": "/",
+    "method": "GET",
+    "controller": "./controllers/example.js",
+    "handler": "index"
+  }
+]

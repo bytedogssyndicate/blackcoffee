@@ -1,0 +1,29 @@
+{
+  "name": "BlackCoffee",
+  "version": "1.0.0",
+  "description": "Application Server",
+  "main": "BlackCoffee.js",
+  "scripts": {
+    "start": "PORT=9791 node BlackCoffee.js",
+    "dev": "nodemon BlackCoffee.js",
+    "build": "",
+    "build:check": ""
+  },
+  "keywords": [
+    "server",
+    "backend",
+    "application-server",
+    "MVC"
+  ],
+  "author": "Benjamín Sánchez Cárdenas",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "jerkjs": "^2.4.1",
+    "mariadb": "^3.4.0",
+    "qbuilderjs": "^1.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
